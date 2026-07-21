@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653192084030",
+    "project_id": "locationtrackerapp-acebd",
+    "storage_bucket": "locationtrackerapp-acebd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653192084030:android:0645778e5452ee5187ef6f",
+        "android_client_info": {
+          "package_name": "com.example.locationtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrj6MzDA3y4DF--Z0dbBPXYW-nQGrcIKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
